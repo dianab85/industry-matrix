@@ -3242,6 +3242,7 @@ input[type="radio"]:checked ~ .graph-button-radio--orange-acc:before {
 .credit-link {
   font-size: 16px;
   color: #333333;
+  font-weight: 600;
   text-decoration: underline;
   text-decoration-color:#FF4766;
 }
@@ -3249,6 +3250,7 @@ input[type="radio"]:checked ~ .graph-button-radio--orange-acc:before {
 .credit-link:hover {
   cursor:links;
   color: #333333;
+  font-weight: 600;
   text-decoration: underline;
   text-decoration-color:#FF4766;
 }
