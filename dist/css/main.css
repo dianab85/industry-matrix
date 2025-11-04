@@ -3239,4 +3239,18 @@ input[type="radio"]:checked ~ .graph-button-radio--orange-acc:before {
   display: none;
 }
 
+.credit-link {
+  font-size: 16px;
+  color: #333333;
+  text-decoration: underline;
+  text-decoration-color:#FF4766;
+}
+
+.credit-link:hover {
+  cursor:links;
+  color: #333333;
+  text-decoration: underline;
+  text-decoration-color:#FF4766;
+}
+
 /*# sourceMappingURL=maps/main.css.map */

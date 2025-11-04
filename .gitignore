@@ -3,3 +3,4 @@ db/db.php
 yarn.lock
 .idea/
 ../../.idea/
+db/interactive_data.php

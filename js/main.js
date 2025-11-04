@@ -277,7 +277,6 @@ function createGraph() {
 getCoord($('#industry-matrix tbody td:nth-child(2)').height(), $('#industry-matrix tbody td:nth-child(2)').width());
 
 
-
 //rebuild svg
 $(window).resize(function () {
 
@@ -435,20 +434,20 @@ $('#industry-matrix .tab-links').click(function (e) {
 });
 
 
-$('.btn-submit').click(function() {
+// $('.btn-submit').click(function() {
 
-    $.ajax({
-        method: "POST",
-        url: "db/interactive_data.php",
-        data: {submission: JSON.stringify(tabs), interactive_name: interactive_name},
-        success: function (data) {
-            Cookies.set(interactive_name, JSON.stringify(tabs));
-            showResults();
-        }
-    }).done(function() {
+//     $.ajax({
+//         method: "POST",
+//         url: "db/interactive_data.php",
+//         data: {submission: JSON.stringify(tabs), interactive_name: interactive_name},
+//         success: function (data) {
+//             Cookies.set(interactive_name, JSON.stringify(tabs));
+//             showResults();
+//         }
+//     }).done(function() {
 
-    });
-});
+//     });
+// });
 
 function getParameterByName(name, url) {
     if (!url) url = window.location.href;
@@ -460,10 +459,10 @@ function getParameterByName(name, url) {
     return decodeURIComponent(results[2].replace(/\+/g, " "));
 }
 
-var interactive_name = getParameterByName("name");
-if (interactive_name === null || interactive_name === "") {
-    $('.container').html("You must specify an interactive name. Contact Denise Rigato (denise.rigato@keypathedu.com) for help.");
-}
+// var interactive_name = getParameterByName("name");
+// if (interactive_name === null || interactive_name === "") {
+//     $('.container').html("You must specify an interactive name. Contact Denise Rigato (denise.rigato@keypathedu.com) for help.");
+// }
 
 var class_results = getParameterByName("class_results");
 if (class_results === "yes" || Cookies.get(interactive_name) !== undefined) {

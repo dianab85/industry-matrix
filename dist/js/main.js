@@ -373,11 +373,11 @@ function getParameterByName(name, url) {
   return decodeURIComponent(results[2].replace(/\+/g, " "));
 }
 
-var interactive_name = getParameterByName("name");
+// var interactive_name = getParameterByName("name");
 
-if (interactive_name === null || interactive_name === "") {
-  $('.container').html("You must specify an interactive name.");
-}
+// if (interactive_name === null || interactive_name === "") {
+//   $('.container').html("You must specify an interactive name.");
+// }
 
 var class_results = getParameterByName("class_results");
 
